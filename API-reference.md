@@ -14,11 +14,66 @@ Once the data are loaded we can prepare the visualization.
 
 Setup you non spatial visualization using this structure:
 
-``js
+```js
 var sev   = {data: data.sev,  domain: ['1','2','3'] ,  name: 'sev'  };			
 var dayes = {data: data.dayes,  min:0, max: 7, num_bins: 7,  name: 'dayes'};		
 var hours = {data: data.hours,  min:0, max:24, num_bins: 24, name: 'hours'} ;
 
+And now use it to configure add this configuration to visualization
 
-- WGL.addOrdinalHistDimension({data: data.sev,  domain: ['1','2','3'] ,  name: 'sev'  });
+```js
+WGL.addOrdinalHistDimension(sev);
+WGL.addLinearHistDimension(dayes);
 
+And you can configure the filters for each configuration (curently only filters for linear dimensions are supported). The second parametr is filter granulrity so it means how many steps will the final filter have.
+
+```js		
+WGL.addLinearFilter(dayes,7, 'dayesF');		
+WGL.addLinearFilter(hours,24*4, 'hoursF');
+```
+
+Finaly we can add the histograms:
+
+```js
+	var charts = [];
+	charts['sev']   = new StackedBarChart(sev, "chart1", "accident servelity",'servelity');
+	charts['dayes'] = new StackedBarChart(dayes, "chart2", "day of the week", 'dayes');
+	charts['hours'] = new StackedBarChart(hours, "chart3", "hour of the day", 'hours');
+	
+	WGL.addCharts(charts);
+```
+
+Last thing to do is to connect the background map with the ma rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggerd in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
+
+```js
+map.events.register("move", map, onMove);
+```
+where
+
+```js	
+function getTopLeftTC() {
+
+	var tlwgs = (new OpenLayers.LonLat(-180, 90)).transform(
+			new OpenLayers.Projection("EPSG:4326"),
+		 	new OpenLayers.Projection("EPSG:900913"));
+	
+	var s = Math.pow(2, map.getZoom());
+	tlpixel = map.getViewPortPxFromLonLat(tlwgs);
+	res = {
+			x : -tlpixel.x / s,
+			y : -tlpixel.y / s
+	}
+	//console.log(res);
+	return res;
+}
+	
+function onMove() {			
+		WGL.mcontroller.zoommove(map.getZoom(), getTopLeftTC(), WGL.filterByExt);
+}
+````
+
+And render all the data first time
+
+```js		
+		WGL.render();
+```
