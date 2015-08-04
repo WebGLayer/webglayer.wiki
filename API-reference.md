@@ -18,13 +18,13 @@ Setup you non spatial visualization using this structure:
 var sev   = {data: data.sev,  domain: ['1','2','3'] ,  name: 'sev'  };			
 var dayes = {data: data.dayes,  min:0, max: 7, num_bins: 7,  name: 'dayes'};		
 var hours = {data: data.hours,  min:0, max:24, num_bins: 24, name: 'hours'} ;
-
+```
 And now use it to configure add this configuration to visualization
 
 ```js
 WGL.addOrdinalHistDimension(sev);
 WGL.addLinearHistDimension(dayes);
-
+```
 And you can configure the filters for each configuration (curently only filters for linear dimensions are supported). The second parametr is filter granulrity so it means how many steps will the final filter have.
 
 ```js		
