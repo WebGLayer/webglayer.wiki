@@ -10,3 +10,15 @@ Example - POINT(14 50) in WGS = POINT(1558472.87110583, 6446275.84101716) in Mer
 
 Once the data are loaded we can prepare the visualization.
 
+- WGL.addMapDimension(pts, map) - where data.pts is array of coordinates and map is id of the div of the map.
+
+Setup you non spatial visualization using this structure:
+
+``js
+var sev   = {data: data.sev,  domain: ['1','2','3'] ,  name: 'sev'  };			
+var dayes = {data: data.dayes,  min:0, max: 7, num_bins: 7,  name: 'dayes'};		
+var hours = {data: data.hours,  min:0, max:24, num_bins: 24, name: 'hours'} ;
+
+
+- WGL.addOrdinalHistDimension({data: data.sev,  domain: ['1','2','3'] ,  name: 'sev'  });
+
