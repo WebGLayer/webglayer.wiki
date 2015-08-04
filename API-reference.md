@@ -3,9 +3,9 @@ Everything important in WebGLayer is scoped under `WGL`. To be able to call WGL 
 
 To be able to start to configure your visualization you need at first to load your data set. Lets assume that we have loaded object 'data' that consist of e.g. 4 equal size array where each array correspond to one column of the dataset.
 
-#Map coordiantes
+#Map coordinates
 
-the map cooridnates must be in the pixel coordinates of tile level 0 of Mercator projection. The equation for that is:
+the map coordinates must be in the pixel coordinates of tile level 0 of Mercator projection. The equation for that is:
 X_p = (x_m  + 20037508.34) / (20037508.34*2)*256 
 Y_p = (-y_m - 20037508.34) / (20037508.34*2)*256 +256 ;
 
