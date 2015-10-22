@@ -12,7 +12,7 @@ Once the data are loaded we can prepare the visualization.
 
 - WGL.addMapDimension(pts, map) - where data.pts is array of coordinates and map is id of the div of the map.
 
-Setup you non spatial visualization using this structure:
+Setup your non-spatial visualization using this structure:
 
 ```js
 var sev   = {data: data.sev,  domain: ['1','2','3'] ,  name: 'sev'  };			
@@ -25,14 +25,14 @@ And now use it to configure add this configuration to visualization
 WGL.addOrdinalHistDimension(sev);
 WGL.addLinearHistDimension(dayes);
 ```
-And you can configure the filters for each configuration (curently only filters for linear dimensions are supported). The second parametr is filter granulrity so it means how many steps will the final filter have.
+And and configure the filters for each configuration (currently only filters for linear dimensions are supported). The second parameter is filter granularity so it means how many steps will the final filter have.
 
 ```js		
 WGL.addLinearFilter(dayes,7, 'dayesF');		
 WGL.addLinearFilter(hours,24*4, 'hoursF');
 ```
 
-Finaly we can add the histograms:
+Finally we can add the histograms:
 
 ```js
 	var charts = [];
@@ -43,7 +43,7 @@ Finaly we can add the histograms:
 	WGL.addCharts(charts);
 ```
 
-Last thing to do is to connect the background map with the ma rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggerd in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
+Last thing to do is to connect the background map with the ma rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggered in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
 
 ```js
 map.events.register("move", map, onMove);
