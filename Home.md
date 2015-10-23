@@ -9,6 +9,6 @@ The library supports interactions:
 * Filter by polygon (polybrush)
 
 # API Documentation
-[Instalation](https://github.com/jezekjan/webglayer/wiki/Instalation)
-[API reference](https://github.com/jezekjan/webglayer/wiki/API-reference)
-[Tutorial](https://github.com/jezekjan/webglayer/wiki/Tutorial)
+* [Instalation](https://github.com/jezekjan/webglayer/wiki/Instalation)
+* [API reference](https://github.com/jezekjan/webglayer/wiki/API-reference)
+* [Tutorial](https://github.com/jezekjan/webglayer/wiki/Tutorial)
