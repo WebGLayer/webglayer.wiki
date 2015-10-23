@@ -37,5 +37,5 @@ adds the list of StackedBarChart object that will be updated on filter changes.
 #### WGL.initFilters();
 Initialize and apply all the filters for the first time.
 
-### 	WGL.mcontroller.zoommove(_zoom_, _topleft_);
+#### WGL.mcontroller.zoommove(_zoom_, _topleft_);
 Renders the map for give _zoom_ and _topleft_ parametr. See tutorial [tutorial](https://github.com/jezekjan/webglayer/wiki/Tutorial) for details.
