@@ -28,5 +28,5 @@ Add linear dimemension. _datao_ looks like:
 {data: hours,  min:0, max:24, num_bins: 24, name: 'hours',type:'linear'},
 where data is array of values, min and max specify the value range and num_bin the number of bins for aggregation.
 
-#### StackedBarChart(_datao_, divid, xlabel, name);
-Construcs the d3 stacked bar chart for the Ordinal or Linear dimension. 
+#### StackedBarChart(_datao_, _divid_, _xlabel_);
+Constructs the stacked bar chart (based on d3) with filters for the Ordinal or Linear dimension. _datao_ is same as for WGL.addLinearHistDimension or WGL.addOrdinalHistDimension, _divid_is the id of div element, where the chart should be rendered, _xlabel_ is label for x axis.
