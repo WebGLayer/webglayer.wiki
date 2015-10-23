@@ -39,3 +39,8 @@ Initialize and apply all the filters for the first time.
 
 #### WGL.mcontroller.zoommove(_zoom_, _topleft_);
 Renders the map for give _zoom_ and _topleft_ parametr. See tutorial [tutorial](https://github.com/jezekjan/webglayer/wiki/Tutorial) for details.
+
+#### WGL.filterDim(_dimname_, _filter_);
+Filters the dimension of the name _dimname_. _filter_ is array of filters that should be applied. E.g. {0:[0,1], 1:[2,3]}. In the case of spatial dimension the filter is a and array of triangles vertices that composes the spatial filter.
+
+
