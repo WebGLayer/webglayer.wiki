@@ -30,3 +30,12 @@ where data is array of values, min and max specify the value range and num_bin t
 
 #### StackedBarChart(_datao_, _divid_, _xlabel_);
 Constructs the stacked bar chart (based on d3) with filters for the Ordinal or Linear dimension. _datao_ is same as for WGL.addLinearHistDimension or WGL.addOrdinalHistDimension, _divid_is the id of div element, where the chart should be rendered, _xlabel_ is label for x axis.
+
+#### WGL.addCharts(_charts_);
+adds the list of StackedBarChart object that will be updated on filter changes.
+
+#### WGL.initFilters();
+Initialize and apply all the filters for the first time.
+
+### 	WGL.mcontroller.zoommove(_zoom_, _topleft_);
+Renders the map for give _zoom_ and _topleft_ parametr. See tutorial [tutorial](https://github.com/jezekjan/webglayer/wiki/Tutorial) for details.
