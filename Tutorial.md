@@ -4,10 +4,10 @@ The position of a map coordinates must be in the pixel coordinates of tile level
 X_p = (x_m  + 20037508.34) / (20037508.34*2)*256 
 Y_p = (-y_m - 20037508.34) / (20037508.34*2)*256 +256 ;
 
-Example - 
-POINT(14 50) in WGS = 
-POINT(1558472.87110583, 6446275.84101716) in Mercator = 
-POINT(137.955555556941, 86.8210622972998) in pixels.
+Example of coordinates of the same point in various systems 
+* POINT(14 50) in WGS
+* POINT(1558472.87110583, 6446275.84101716) in Mercator
+* POINT(137.955555556941, 86.8210622972998) in pixels. This coordinates needs to be used.
 
 Once the data are loaded we can prepare the visualization.
 
@@ -26,7 +26,7 @@ And now use it to configure add this configuration to visualization
 WGL.addOrdinalHistDimension(sev);
 WGL.addLinearHistDimension(dayes);
 ```
-And and configure the filters for each configuration (currently only filters for linear dimensions are supported). The second parameter is filter granularity so it means how many steps will the final filter have.
+And and configure the filters for each configuration. The second parameter is filter granularity so it means how many steps will the final filter have.
 
 ```js		
 WGL.addLinearFilter(dayes,7, 'dayesF');		
@@ -44,7 +44,7 @@ Finally we can add the histograms:
 	WGL.addCharts(charts);
 ```
 
-Last thing to do is to connect the background map with the ma rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggered in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
+Last thing to do is to connect the background map with the map rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggered in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
 
 ```js
 map.events.register("move", map, onMove);
@@ -78,3 +78,5 @@ And render all the data first time
 ```js		
 		WGL.render();
 ```
+
+For setting up the bacground map see the examples/birmingham/js/map.js as an example of OpenLayers ussage. Configure similarity Leaflet or GoogleMaps API is also feasible.
