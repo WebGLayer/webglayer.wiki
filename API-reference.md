@@ -16,10 +16,17 @@ Function enable to filter all the data that are out of the visible space;
 
 #### WGL.addOrdinalHistDimension(_datao_);
 Adds Ordinal dimension. _datao_ looks like:
-{data: sev,  domain: ['1','2','3'] ,  name: 'sev', type:'ordinal' };
-Where data is array of values, domain specify the ordinal values in the dataset.
+{data: sev,  domain: ['1','2','3'] ,  name: 'sev', type:'ordinal' },
+where data is array of values, domain specify the ordinal values in the dataset.
 
 #### WGL.addLinearFilter(_datao_, _steps_ ,_name_)
 
 Adds filter to the data object. The _datao_ is the same as in WGL.addOrdinalHistDimension(_datao_). _steps_ specifies the number of steps of the filter (for ordinal data most probably same as the number of element in the domain). _name_ specify the name of the filter for later use.
 
+#### WGL.addLinearHistDimension(_datao_);
+Add linear dimemension. _datao_ looks like:
+{data: hours,  min:0, max:24, num_bins: 24, name: 'hours',type:'linear'},
+where data is array of values, min and max specify the value range and num_bin the number of bins for aggregation.
+
+#### StackedBarChart(_datao_, divid, xlabel, name);
+Construcs the d3 stacked bar chart for the Ordinal or Linear dimension. 
