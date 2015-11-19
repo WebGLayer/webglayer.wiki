@@ -12,7 +12,7 @@ Adds point symbol map. _pts_ is an array of consecutive x and y coordinates spec
 Register the polybrush filter so that the data can be filtered by polygons. The _dim_ is the name of the visualziation that hold the data that should be filtered. In most cases it identical with the _name_ parameter specified in WGL.addMapDimension or WGL.addHeatMapDimension();
 
 #### WGL.addExtentFilter();
-Function enable to filter all the data that are out of the visible space;
+Function enables to filter all the data that are out of the visible space;
 
 #### WGL.addOrdinalHistDimension(_datao_);
 Adds Ordinal dimension. _datao_ looks like:
@@ -24,7 +24,7 @@ where data is array of values, domain specify the ordinal values in the dataset.
 Adds filter to the data object. The _datao_ is the same as in WGL.addOrdinalHistDimension(_datao_). _steps_ specifies the number of steps of the filter (for ordinal data most probably same as the number of element in the domain). _name_ specify the name of the filter for later use.
 
 #### WGL.addLinearHistDimension(_datao_);
-Add linear dimemension. _datao_ looks like:
+Adds linear dimemension. _datao_ looks like:
 {data: hours,  min:0, max:24, num_bins: 24, name: 'hours',type:'linear'},
 where data is array of values, min and max specify the value range and num_bin the number of bins for aggregation.
 
