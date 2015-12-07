@@ -1,3 +1,5 @@
+This is a API referene for version v1.0.1.
+
 #### WGL(_numrec_, _url_, _divid_)
 Instantiates the WGL object. The _numrec_ specify the number of records, _url_ specify the shader folder, _divid_ specify the id of the div element for map rendering.
 
