@@ -4,6 +4,7 @@ The supported visualization techniques in v1.0 are:
 * Histograms (rendered by d3.js)
 * Point Symbol map (rendered by WebGL)
 * Heat map (rendered by WebGL)
+* Parallel coordinates (experimental)
 
 The library supports interactions:
 * Filter by attribute (brush&link)
