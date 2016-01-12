@@ -1,8 +1,10 @@
 To be able to start to configure your visualization you need at first to load your data set. See the /examples/birmingham/js/DataLoader.js for example. Lets assume that we have loaded object 'data' that consist of e.g. 4 equal size array where each array correspond to one column of the dataset and includes two columns that express the position of the record.
 
 The position of a map coordinates must be in the pixel coordinates of tile level 0 of Mercator projection. The equation for that is:
-X_p = (x_m  + 20037508.34) / (20037508.34*2)*256 
-Y_p = (-y_m - 20037508.34) / (20037508.34*2)*256 +256 ;
+
+`X_p = (x_m  + 20037508.34) / (20037508.34 * 2) * 256 `
+
+`Y_p = (-y_m - 20037508.34) / (20037508.34 * 2) * 256 + 256 ;`
 
 Example of coordinates of the same point in various systems 
 * POINT(14 50) in WGS
