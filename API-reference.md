@@ -52,3 +52,5 @@ Updates the size of the map. Usually triggered when the browser window is change
 #### WGL.mcontroller.resize();
 Resize the map drawing area according the size of the map div.
 
+
+
