@@ -21,6 +21,7 @@ Three categories of data are distinguished in the histogram:
 Users can make selections directly in the histogram and the data on the map is directly filtered accordingly. Such a filtering allows to compare the actual selection with the rest of the data. 
 This filter might be used e.g. to filter traffic accidents of a certain severity (fatal, light), to visualise accidents that happened at certain hours of the day or on certain days of the week, or to select accidents that only happened on highways or streets with a certain speed limit.
 ![histogram](http://webglayer.org/images/user_guide/histogram-multiple-selection.png)
+
 Users can also ‘zoom’ to the _**selected / unselected / out**_ data to consult the exact values (number of items) on the vertical axis. By clicking on the _**orange / purple / light blue square**_, the column chart is automatically ‘zoomed’ to the selected category of data. 
 In this example, the chart is zoomed to the highest orange column. The scale is adjusted as well and users can thus analyse how the number of the selected records evolves during the day.
 ![zoomed to selected data](http://webglayer.org/images/user_guide/histogram-zoomed.png)
