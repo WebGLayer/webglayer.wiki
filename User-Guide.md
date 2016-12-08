@@ -18,7 +18,7 @@ Three categories of data are distinguished in the histogram:
  * ___unselected (purple)___ – remaining (unselected) data inside the current map view
  * ___out (light blue)___ - data out of the current map view 
 
-Users can make selections directly in the histogram and the data on the map is directly filtered accordingly. Such a filtering allows to compare the actual selection with the rest of the data. 
+Users can make selections directly in the histogram and the data on the map is filtered accordingly. Such a filtering allows to compare the actual selection with the rest of the data. 
 This filter might be used e.g. to filter traffic accidents of a certain severity (fatal, light), to visualise accidents that happened at certain hours of the day or on certain days of the week, or to select accidents that only happened on highways or streets with a certain speed limit.
 ![histogram](http://webglayer.org/images/user_guide/histogram-multiple-selection.png)
 
