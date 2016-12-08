@@ -30,8 +30,8 @@ Polygon filter enables users to specify an area for data analysis by sketching a
 ![Polygon filter](http://webglayer.org/images/user_guide/polygon.png)
 ### Parallel coordinates
 Parallel coordinates is an interactive tool to show relationships and patterns among the variables in the dataset. Filters can be applied (and modified by dragging) at multiple variables simultaneously. The selected data range is displayed by an orange frame on the scale. The selection can be cancelled by clicking on the axis out of the orange selection. The density of the relationships is depicted from transparent green (low density) to red (high density).  
-Traffic accidents that occurred during the morning rush hour (6-10 AM) on weekdays are selected in the following example. It is clear that the accidents are spread evenly over the weekdays, mostly happened on single and dual carriageways, and the majority was of a slight severity.
 ![Parallel Coordinates](http://webglayer.org/images/user_guide/parallel_coordinates.png)
+Traffic accidents that occurred during the morning rush hour (6-10 AM) on weekdays are selected in the following example. It is clear that the accidents are spread evenly over the weekdays, mostly happened on single and dual carriageways, and the majority was of a slight severity.
 
 ## Heatmap controls
 **Heatmap radius** allows to modify the intensity of the heatmap by changing the radius of data points.
