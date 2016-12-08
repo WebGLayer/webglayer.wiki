@@ -18,22 +18,19 @@ Three categories of data are distinguished in the histogram:
  * ___out (light blue)___ - data out of the current map view 
 Users can make selections directly in the histogram and the data on the map is directly filtered accordingly. Such a filtering allows to compare the actual selection with the rest of the data. 
 This filter might be used e.g. to filter traffic accidents of a certain severity (fatal, light), to visualise accidents that happened at certain hours of the day or on certain days of the week, or to select accidents that only happened on highways or streets with a certain speed limit.
-
-Users can also ‘zoom’ to the selected/unselected/out data to consult the exact values (number of items) on the vertical axis. By clicking on the orange/purple/light blue square, the column chart is automatically ‘zoomed’ to the selected category of data. 
+![histogram](http://webglayer.org/images/user_guide/histogram-multiple-selection.png)
+Users can also ‘zoom’ to the _**selected / unselected / out**_ data to consult the exact values (number of items) on the vertical axis. By clicking on the _**orange / purple / light blue square**_, the column chart is automatically ‘zoomed’ to the selected category of data. 
 In this example, the chart is zoomed to the highest orange column. The scale is adjusted as well and users can thus analyse how the number of the selected records evolves during the day.
-
+![zoomed to selected data](http://webglayer.org/images/user_guide/histogram-zoomed.png)
 **Polygon Filter**: Polygon filter enables users to specify an area for data analysis by sketching a polygon directly in the map. Multiple polygons can be drawn in a single map. Once a polygon is created, the histograms (in the right panel) can be consulted to gain insights on the amount and distribution of records in the selected area (e.g. hour of the day, day of the week etc.)
-
+![Polygon filter](http://webglayer.org/images/user_guide/polygon.png)
 **Parallel coordinates**: Parallel coordinates is an interactive tool to show relationships and patterns among the variables in the dataset. Filters can be applied (and modified by dragging) at multiple variables simultaneously. The selected data range is displayed by an orange frame on the scale. The selection can be cancelled by clicking on the axis out of the orange selection. The density of the relationships is depicted from transparent green (low density) to red (high density).
 Traffic accidents that occurred during the morning rush hour (6-10 AM) on weekdays are selected in the following example. It is clear that the accidents are spread evenly over the weekdays, mostly happened on single and dual carriageways, and the majority was of a slight severity.
-
-
+![Parallel Coordinates](http://webglayer.org/images/user_guide/parallel_coordinates.png)
 
 ## Heatmap controls
-**Hotspot Selection (Density colour picker)**: Users can locate a hotspot by selecting a (high) density range in the ‘Heatmap controls’ colour scale (i.e. typically by selecting the orange/red part of the scale). Records located inside this density range are then displayed as selected in the map. The density colour filter is similar to the tools used in graphics software (e.g. Adobe Photoshop) to select an area by a colour range (colour picker).
-
+**Hotspot Selection (Density colour picker)**: Users can locate a hotspot by selecting a (high) density range in the ‘Heatmap controls’ colour scale (i.e. typically by selecting the orange/red part of the scale). Records located inside this density range are then displayed as selected in the map. The density colour filter is similar to the tools used in graphics software (e.g. Adobe Photoshop) to select an area by a colour range (colour picker).  
 The blue part of the scale (to the left) serves as a density scale for the remaining (unselected) records, which are displayed in the shades of blue in the map.
-
-
+![Hotspot filtering](http://webglayer.org/images/user_guide/hotspot.png)
 **Heatmap radius** allows to modify the intensity of the heatmap by changing the radius of data points.
 
