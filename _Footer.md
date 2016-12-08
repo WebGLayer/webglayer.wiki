@@ -1,3 +1,3 @@
-Visit our [Youtube Channel](https://www.youtube.com/channel/UCnuUeXR5KsWRwrkaW_ZBnAg) for WebGLayer videos.
+Visit our [YouTube Channel](https://www.youtube.com/channel/UCnuUeXR5KsWRwrkaW_ZBnAg) for WebGLayer videos.
 
 Are you interested in a custom visualisation of your data? Do not hesitate to contact us at [InnoConnect.net](http://innoconnect.net/)! 
