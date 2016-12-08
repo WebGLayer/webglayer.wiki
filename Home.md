@@ -13,7 +13,8 @@ The library supports interactions:
 
 
 ##  Resources
-* [Instalation](https://github.com/jezekjan/webglayer/wiki/Instalation)
+* [Installation](https://github.com/jezekjan/webglayer/wiki/Installation)
 * [API reference](https://github.com/jezekjan/webglayer/wiki/API-reference)
-* [Tutorial](https://github.com/jezekjan/webglayer/wiki/Tutorial)
+* [Configuration Tutorial](https://github.com/jezekjan/webglayer/wiki/Configuration-Tutorial)
+* [User Guide](https://github.com/jezekjan/webglayer/wiki/User-Guide) 
 * [Running example](http://jezekjan.github.io/webglayer/examples/v1.0/examples/birmingham/) 
