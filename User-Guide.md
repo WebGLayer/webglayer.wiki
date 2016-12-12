@@ -40,4 +40,4 @@ Traffic accidents that occurred during the morning rush hour (6-10 AM) on weekda
 The blue part of the scale (to the left) serves as a density scale for the remaining (unselected) records, which are displayed in the shades of blue in the map.
 ![Hotspot filtering](http://webglayer.org/images/user_guide/hotspot.png)
 
-**Auto-adjust colour scale** feature enables an automatic adjustment of the heatmap colour scale to the data displayed in the current map view. When the auto-adjustment is disabled, users can adjust the colour scale manually.
+**Auto-adjust colour scale** feature enables an automatic adjustment of the heatmap colour scale to the data currently displayed in the map view. While shifting the map, the heatmap colour scale is automatically re-adjusted according to the density of the currently visible records. When the auto-adjustment is disabled, users can adjust the colour scale manually.
