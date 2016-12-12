@@ -39,3 +39,5 @@ Traffic accidents that occurred during the morning rush hour (6-10 AM) on weekda
 **Hotspot Selection (Density colour picker)**: Users can locate a hotspot by selecting a (high) density range in the ‘Heatmap controls’ colour scale (i.e. typically by selecting the orange/red part of the scale). Records located inside this density range are then displayed as selected in the map. The density colour filter is similar to the tools used in graphics software (e.g. Adobe Photoshop) to select an area by a colour range (colour picker).  
 The blue part of the scale (to the left) serves as a density scale for the remaining (unselected) records, which are displayed in the shades of blue in the map.
 ![Hotspot filtering](http://webglayer.org/images/user_guide/hotspot.png)
+
+**Auto-adjust colour scale** features enables the automatic adjustment of the heatmap color scale to the data displayed in the current map view. When this auto-adjustment is disables, the user can adjust the colour scale manually.
