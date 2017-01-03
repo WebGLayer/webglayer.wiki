@@ -3,6 +3,7 @@ WebGLayer allows to develop interactive heatmap visualizations of large datasets
 A heatmap is a visualization used to depict the intensity of data at a certain location. We use a color scheme based on a red-green color gradient to visualize the density. A low density (transparent green color) represents a location with a lower amount of records; a high density (red color) indicates a ‘hotspot’, or a high concertation of records.
 
 ## Example: Traffic accidents visualization for Birmingham
+[Live instance](http://opentransportnet.eu/nl/web/birmingham/car-accidents)
 **Heat map:** Showing the traffic accidents in Birmingham. Low intensity of car accidents in the area= green, high intensity= red. The purple icons show schools in the neighbourhood. Blue dots show the locations of single traffic accidents.  
 **Data filtering options (right panel)**: The traffic accidents between 8 and 10 AM are selected, with an accident severity of “fatal” and “serious”. Further querying can be done through “day of the week”, “speed limit” and “date”.  
 **Parallel coordinates (corner left panel):** Showing relationships among the variables in the dataset. It is clear that the selected accidents occurring between 8 and 10 AM happened on different weekdays, and mostly on single carriageways, dual carriageways, one-way streets and roundabouts with a speed limit of 40 and 30 miles per hour.  
