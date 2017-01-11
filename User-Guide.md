@@ -1,6 +1,6 @@
 ## About
 WebGLayer allows to develop interactive heatmap visualizations of large datasets by implementing multiple linked views to present data. Each of the views enables different interactions (such as filtering or relationship analysis) that trigger an instant update of the other views. Users thus benefit from immediate and dynamic data visualizations, gain better understanding of data by applying filters, and develop the opportunity to discover relationships and patterns in the data.  
-A heatmap is a visualization used to depict the intensity of data at a certain location. We use a color scheme based on a red-green color gradient to visualize the density. A low density (transparent green color) represents a location with a lower amount of records; a high density (red color) indicates a ‘hotspot’, or a high concertation of records.
+A heatmap is a visualization used to depict the intensity of data at a certain location. We use a color scheme based on a red-green color gradient to visualize the density. A low density (transparent green color) represents a location with a lower amount of records; a high density (red color) indicates a ‘hotspot’, or a high concentration of records.
 
 ## Example: Traffic accidents visualization for Birmingham
 [Link to the application](http://opentransportnet.eu/nl/web/birmingham/car-accidents)
