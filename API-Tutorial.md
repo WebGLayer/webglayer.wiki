@@ -1,4 +1,4 @@
-To be able to start to configure your visualization you need at first to load your data set. See the /examples/birmingham/js/DataLoader.js for example. Lets assume that we have loaded object 'data' that consist of e.g. 4 equal size array where each array correspond to one column of the dataset and includes two columns that express the position of the record.
+To be able to start to configure your visualization you need at first to load your data set. See the /examples/birmingham/js/DataLoader.js for example. Let's assume that we have loaded object 'data' that consist of e.g. 4 equal size array where each array corresponds to one column of the dataset and includes two columns that express the position of the record.
 
 The position of a map coordinates must be in the pixel coordinates of tile level 0 of Mercator projection. The equation for that is:
 
@@ -9,11 +9,11 @@ The position of a map coordinates must be in the pixel coordinates of tile level
 Example of coordinates of the same point in various systems 
 * POINT(14 50) in WGS84
 * POINT(1558472.87110583, 6446275.84101716) in Mercator
-* POINT(137.955555556941, 86.8210622972998) in pixels. This coordinates needs to be used.
+* POINT(137.955555556941, 86.8210622972998) in pixels. These coordinates need to be used.
 
 Once the data are loaded we can prepare the visualization.
 
-- WGL.addMapDimension(pts, map) - where data.pts is array of coordinates and map is id of the div of the map.
+- WGL.addMapDimension(pts, map) - where data.pts is an array of coordinates and map is ID of the div of the map.
 
 Setup your non-spatial visualization using this structure:
 
@@ -35,7 +35,7 @@ WGL.addLinearFilter(dayes,7, 'dayesF');
 WGL.addLinearFilter(hours,24*4, 'hoursF');
 ```
 
-Finally we can add the histograms:
+Finally, we can add the histograms:
 
 ```js
 	var charts = [];
@@ -46,7 +46,7 @@ Finally we can add the histograms:
 	WGL.addCharts(charts);
 ```
 
-Last thing to do is to connect the background map with the map rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggered in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
+The last thing to do is to connect the background map with the map rendered by WebGLayer. To do so we must call the WGL.mcontroller.zoommove function when move or zoom events are triggered in the hosting map view. Considering the OpenLayers as a hosting library we do that using this code:
 
 ```js
 map.events.register("move", map, onMove);
@@ -81,4 +81,4 @@ And render all the data first time
 		WGL.render();
 ```
 
-For setting up the bacground map see the examples/birmingham/js/map.js as an example of OpenLayers ussage. Configure similarity Leaflet or GoogleMaps API is also feasible.
+For setting up the background map see the examples/birmingham/js/map.js as an example of OpenLayers usage. Configure similarity Leaflet or GoogleMaps API is also feasible.
