@@ -7,7 +7,7 @@ The position of a map coordinates must be in the pixel coordinates of tile level
 `Y_p = (-y_m - 20037508.34) / (20037508.34 * 2) * 256 + 256 ;`
 
 Example of coordinates of the same point in various systems 
-* POINT(14 50) in WGS
+* POINT(14 50) in WGS84
 * POINT(1558472.87110583, 6446275.84101716) in Mercator
 * POINT(137.955555556941, 86.8210622972998) in pixels. This coordinates needs to be used.
 
