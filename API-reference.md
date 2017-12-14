@@ -23,7 +23,7 @@ where data is array of values, domain specify the ordinal values in the dataset.
 
 #### WGL.addLinearFilter(_datao_, _steps_ ,_name_)
 
-Adds filter to the data object. The _datao_ is the same as in WGL.addOrdinalHistDimension(_datao_). _steps_ specifies the number of steps of the filter (for ordinal data most probably same as the number of element in the domain). _name_ specify the name of the filter for later use.
+Adds filter to the data object. The _datao_ is the same as in WGL.addOrdinalHistDimension(_datao_). _steps_ specifies the number of steps of the filter (for ordinal data most probably same as the number of elements in the domain). _name_ specify the name of the filter for later use.
 
 #### WGL.addLinearHistDimension(_datao_);
 Adds linear dimemension. _datao_ looks like:
