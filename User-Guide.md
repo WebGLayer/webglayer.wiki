@@ -36,7 +36,7 @@ Parallel coordinates is an interactive tool to show relationships and patterns a
 Traffic accidents that occurred during the morning rush hour (6-10 AM) on weekdays are selected in the example above. It is obvious that the accidents are spread evenly over the weekdays, mostly happened on single and dual carriageways, and the majority was of a slight severity.
 
 ## Heatmap controls
-**Heatmap radius** allows to modify the granularity of the heatmap by changing the radius of data points.
+**Heatmap radius** allows to modify the granularity (i.e. kernel size) of the heatmap by changing the radius of data points.
 
 **Hotspot Selection (Density colour picker)**: Users can locate a hotspot by selecting a (high) density range in the ‘Heatmap controls’ colour scale (i.e. typically by selecting the orange/red part of the scale). Records located inside this density range are then displayed as selected in the map. The density colour filter is similar to the tools used in graphics software (e.g. Adobe Photoshop) to select an area by a colour range (colour picker).  
 The blue part of the scale (to the left) serves as a density scale for the remaining (unselected) records, which are displayed in the shades of blue in the map.
