@@ -7,8 +7,8 @@ The position of a map coordinates must be in the pixel coordinates of tile level
 `Y_p = (-y_m - 20037508.34) / (20037508.34 * 2) * 256 + 256 ;`
 
 Example of coordinates of the same point in various systems 
-* POINT(14 50) in WGS84
-* POINT(1558472.87110583, 6446275.84101716) in Mercator
+* POINT(14 50) in WGS84 (EPSG:4326)
+* POINT(1558472.87110583, 6446275.84101716) in Mercator (EPSG:3857)
 * POINT(137.955555556941, 86.8210622972998) in pixels. These coordinates need to be used.
 
 Once the data are loaded we can prepare the visualization.
